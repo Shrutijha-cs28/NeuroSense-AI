@@ -1,0 +1,46 @@
+__pycache__/
+*.py[cod]
+.venv/
+.venv*/
+venv/
+.python-version
+.env
+.env.*
+!.env.example
+.DS_Store
+Thumbs.db
+
+# Editor and operating-system files
+.vscode/
+.idea/
+*.swp
+
+# Generated artifacts
+models/**
+!models/.gitkeep
+!models/alzheimer_darwin.joblib
+!models/parkinsons_uci_replicated.joblib
+reports/**
+!reports/.gitkeep
+!reports/alzheimer_darwin_metrics.json
+!reports/alzheimer_mri_images_metrics.json
+!reports/alzheimer_nemar_eeg_metrics.json
+!reports/parkinsons_uci_replicated_metrics.json
+!reports/explanations/
+reports/explanations/**
+!reports/explanations/shap_summary.json
+!reports/explanations/shap_summary.png
+!reports/explanations/shap_feature_summary.csv
+
+# Local data staging; keep the repository's supplied datasets tracked
+data/raw/
+data/interim/
+data/processed/
+data/approved/**
+!data/approved/.gitkeep
+data/external/uci_parkinsons/dataset.zip
+
+# Local one-off files / archives
+*.crdownload
+*.tar.gz
+*.zip

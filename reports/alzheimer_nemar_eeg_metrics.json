@@ -1,0 +1,66 @@
+{
+  "task": "NEMAR Alzheimer EEG cohort versus healthy controls; FTD excluded",
+  "source": "NEMAR on004504 v1.0.0, DOI 10.82901/nemar.on004504, CC0 as listed by NEMAR",
+  "participants": 65,
+  "class_counts": {
+    "healthy_control": 29,
+    "Alzheimer_cohort": 36
+  },
+  "features": 190,
+  "evaluation": "5-fold StratifiedGroupKFold grouped by participant_id",
+  "cross_validation": {
+    "accuracy": 0.8,
+    "balanced_accuracy": 0.7959770114942528,
+    "macro_f1": 0.7969238163902908,
+    "roc_auc": 0.8668582375478928,
+    "auprc": 0.8539452714537316,
+    "brier_score": 0.1438338310985453,
+    "sensitivity_class_1": 0.8333333333333334,
+    "specificity_class_0": 0.7586206896551724,
+    "precision_class_1": 0.8108108108108109,
+    "classification_report": {
+      "healthy_control": {
+        "precision": 0.7857142857142857,
+        "recall": 0.7586206896551724,
+        "f1-score": 0.7719298245614035,
+        "support": 29.0
+      },
+      "Alzheimer_cohort": {
+        "precision": 0.8108108108108109,
+        "recall": 0.8333333333333334,
+        "f1-score": 0.821917808219178,
+        "support": 36.0
+      },
+      "accuracy": 0.8,
+      "macro avg": {
+        "precision": 0.7982625482625483,
+        "recall": 0.7959770114942528,
+        "f1-score": 0.7969238163902908,
+        "support": 65.0
+      },
+      "weighted avg": {
+        "precision": 0.7996138996138995,
+        "recall": 0.8,
+        "f1-score": 0.7996154770487862,
+        "support": 65.0
+      }
+    },
+    "confusion_matrix_labels_0_1": [
+      [
+        22,
+        7
+      ],
+      [
+        6,
+        30
+      ]
+    ]
+  },
+  "majority_class_baseline": {
+    "accuracy": 0.5538461538461539,
+    "balanced_accuracy": 0.5,
+    "macro_f1": 0.3564356435643564
+  },
+  "features_description": "Per-channel absolute log power and relative power in delta, theta, alpha, beta, and gamma bands from NEMAR denoised EEG.",
+  "warning": "Small single-source cohort; internal grouped CV is not external or clinical validation. This EEG cohort is not paired with MRI data. Research/education only; not for diagnosis or screening."
+}

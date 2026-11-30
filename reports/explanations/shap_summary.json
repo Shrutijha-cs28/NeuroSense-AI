@@ -1,0 +1,88 @@
+{
+  "model": "models\\alzheimer_nemar_eeg.joblib",
+  "rows_explained": 65,
+  "class_explained": "class index 1 (disease cohort)",
+  "top_features_by_mean_absolute_shap": [
+    {
+      "feature": "eeg__alpha_logpower__o2",
+      "mean_absolute_shap": 0.029386848291398295
+    },
+    {
+      "feature": "eeg__delta_relative__o2",
+      "mean_absolute_shap": 0.02502088973458185
+    },
+    {
+      "feature": "eeg__beta_logpower__o2",
+      "mean_absolute_shap": 0.02173444589640324
+    },
+    {
+      "feature": "eeg__beta_logpower__t5",
+      "mean_absolute_shap": 0.021457678754393316
+    },
+    {
+      "feature": "eeg__alpha_logpower__t5",
+      "mean_absolute_shap": 0.020112051981108794
+    },
+    {
+      "feature": "eeg__gamma_logpower__f3",
+      "mean_absolute_shap": 0.018248375474222707
+    },
+    {
+      "feature": "eeg__alpha_relative__o2",
+      "mean_absolute_shap": 0.017939032400140435
+    },
+    {
+      "feature": "eeg__delta_relative__o1",
+      "mean_absolute_shap": 0.017847388157434144
+    },
+    {
+      "feature": "eeg__alpha_logpower__o1",
+      "mean_absolute_shap": 0.017724960860859725
+    },
+    {
+      "feature": "eeg__beta_logpower__t3",
+      "mean_absolute_shap": 0.016919346482754262
+    },
+    {
+      "feature": "eeg__beta_relative__t5",
+      "mean_absolute_shap": 0.016123375210980055
+    },
+    {
+      "feature": "eeg__delta_relative__t5",
+      "mean_absolute_shap": 0.016051385273200033
+    },
+    {
+      "feature": "eeg__delta_relative__fp1",
+      "mean_absolute_shap": 0.015650190087038
+    },
+    {
+      "feature": "eeg__beta_relative__o2",
+      "mean_absolute_shap": 0.014996550840650266
+    },
+    {
+      "feature": "eeg__alpha_relative__t5",
+      "mean_absolute_shap": 0.013653561576106026
+    },
+    {
+      "feature": "eeg__alpha_relative__o1",
+      "mean_absolute_shap": 0.012931924098708263
+    },
+    {
+      "feature": "eeg__delta_relative__f3",
+      "mean_absolute_shap": 0.012884761498146527
+    },
+    {
+      "feature": "eeg__beta_relative__t3",
+      "mean_absolute_shap": 0.012648291643557468
+    },
+    {
+      "feature": "eeg__gamma_logpower__f7",
+      "mean_absolute_shap": 0.012317856879598799
+    },
+    {
+      "feature": "eeg__gamma_logpower__p4",
+      "mean_absolute_shap": 0.012229532363953334
+    }
+  ],
+  "warning": "SHAP describes model behavior on these inputs; these participants were also used to fit the final EEG model. The plot is not independent validation, causal evidence, a diagnosis, or proof of clinical validity."
+}
